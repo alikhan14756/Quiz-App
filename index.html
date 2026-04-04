@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Quiz Master Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="gradient-sphere sphere-1"></div>
+        <div class="gradient-sphere sphere-2"></div>
+        <div class="gradient-sphere sphere-3"></div>
+    </div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Main Container -->
+    <div class="quiz-container">
+        <!-- Progress Bar -->
+        <div class="progress-wrapper">
+            <div class="progress-bar" id="progressBar"></div>
+            <span class="progress-text" id="progressText">1 / 10</span>
+        </div>
+
+        <!-- Glass Card -->
+        <div class="glass-card">
+            <!-- Header -->
+            <div class="quiz-header">
+                <div class="icon">🧠</div>
+                <h1>Quiz Master</h1>
+                <p class="subtitle">Test your knowledge</p>
+            </div>
+
+            <!-- Question Section -->
+            <div class="question-section">
+                <div class="question-number" id="questionNumber">Question 1</div>
+                <h2 class="question-text" id="questionText">Loading...</h2>
+            </div>
+
+            <!-- Answers Grid -->
+            <div class="answers-grid" id="answersGrid">
+                <!-- Buttons injected by JS -->
+            </div>
+
+            <!-- Footer / Controls -->
+            <div class="quiz-footer">
+                <div class="score-display" id="scoreDisplay">Score: 0</div>
+                <button class="btn-next" id="nextBtn" onclick="handleNext()">
+                    <span>Next</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Result Modal -->
+        <div class="result-modal" id="resultModal">
+            <div class="modal-content">
+                <div class="trophy">🏆</div>
+                <h2>Quiz Complete!</h2>
+                <div class="final-score" id="finalScore">0/10</div>
+                <div class="score-message" id="scoreMessage">Great job!</div>
+                <div class="stats" id="stats"></div>
+                <button class="btn-restart" onclick="restartQuiz()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M23 4v6h-6M1 20v-6h6M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/>
+                    </svg>
+                    <span>Play Again</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sound Toggle -->
+    <button class="sound-toggle" id="soundToggle" onclick="toggleSound()">🔊</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
